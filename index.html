@@ -18,6 +18,10 @@
       <a href="./" aria-current="page">Portfolio</a>
       <a href="writeups/">Writeups</a>
     </div>
+    <div class="lang-switch" role="group" aria-label="Language">
+      <button id="btn-en" class="active" onclick="setLang('en')">EN</button>
+      <button id="btn-et" onclick="setLang('et')">ET</button>
+    </div>
   </div>
 </nav>
 
@@ -40,11 +44,6 @@
 </nav>
 
 <div class="wrap">
-  <div class="lang-switch">
-    <button id="btn-en" class="active" onclick="setLang('en')">EN</button>
-    <button id="btn-et" onclick="setLang('et')">ET</button>
-  </div>
-
   <header id="sec-top">
     <div class="header-text">
       <h1 id="name">Juhan Heinlaid</h1>
@@ -202,8 +201,8 @@ const content = {
         details: "Finished 8th onsite. Took first blood on The Mirage. <a href=\"writeups/the-mirage/\">Read the writeup<span class=\"ext\" aria-hidden=\"true\">&#8599;</span></a>" },
       { name: "X3 CTF (No AI)", date: "2026",
         details: "Finished in 48th place." },
-      { name: "Kübernaaskel 26 Final", date: "2026",
-        details: "" }
+      { name: "Kübernaaskel 26 Final [NO LLM]", date: "2026",
+        details: "Very fun no llm national cybersecurity event! Had a punch of fun! Highest solve rate came out to be 30% which is quite awesome, shows how much new Estonian cybersecurity talent there is and also how much there is to improve!" }
     ],
     trophies: [
       { year: "2025", name: "Cyberbattle 25 Final", result: "48. place out of ~500",
@@ -216,7 +215,7 @@ const content = {
       { year: "2026", name: "Special Certificate from the School's Head of IT", result: "The smartest software developer", highlight: true },
       { year: "2026", name: "Mārtiņa-CTF (onsite)", result: "8. place" },
       { year: "2026", name: "X3 CTF (No AI)", result: "48. place" },
-      { year: "2026", name: "Kübernaaskel 26 Final", result: "~", pending: true },
+      { year: "2026", name: "Kübernaaskel 26 Final [NO LLM]", result: "Shared 28-31. place" },
       { year: "2026", name: "Cyberbit platforms Exercises", result: "In progress", pending: true }
     ],
     companies: [
@@ -315,7 +314,7 @@ const content = {
       { year: "2026", name: "Kooli IT valdkonnajuhi eritunnistus", result: "Kõige nutikam tarkvaraarendaja", highlight: true },
       { year: "2026", name: "Mārtiņa-CTF (kohapeal)", result: "8. koht" },
       { year: "2026", name: "X3 CTF (no AI)", result: "48. koht" },
-      { year: "2026", name: "Kübernaaskel 26 finaal", result: "~", pending: true },
+      { year: "2026", name: "Kübernaaskel 26 finaal [NO LLM]", result: "Jagasin 28-31. kohta" },
       { year: "2026", name: "Cyberbit platvormi harjutused", result: "Pooleli", pending: true }
     ],
     companies: [
