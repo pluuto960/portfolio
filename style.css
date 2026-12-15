@@ -312,7 +312,7 @@ header p{
 /* ---------------- competition log (scoreboard) ---------------- */
 .entry-line{
   display: grid;
-  grid-template-columns: calc(var(--cw) * 9) minmax(0, 1fr) calc(var(--cw) * 3);
+  grid-template-columns: calc(var(--cw) * 11) minmax(0, 1fr) calc(var(--cw) * 3);   /* fits "FULL SOLVE" */
   column-gap: calc(var(--cw) * 2);
   align-items: baseline;
 }
@@ -329,13 +329,13 @@ header p{
 .is-top .c-result{ color: var(--bright); font-weight: 700; }
 summary.entry-line:hover .c-title{ color: var(--bright); }
 .entry-body{
-  padding: calc(var(--lh) / 4) 0 calc(var(--lh) / 2) calc(var(--cw) * 11);
+  padding: calc(var(--lh) / 4) 0 calc(var(--lh) / 2) calc(var(--cw) * 13);
   color: var(--muted);
 }
 .entry-body strong{ color: var(--bright); }
 @media (max-width: 35rem){
-  .entry-line{ grid-template-columns: calc(var(--cw) * 8) minmax(0, 1fr) calc(var(--cw) * 3); column-gap: var(--cw); }
-  .entry-body{ padding-left: calc(var(--cw) * 9); }
+  .entry-line{ grid-template-columns: calc(var(--cw) * 11) minmax(0, 1fr) calc(var(--cw) * 3); column-gap: var(--cw); }
+  .entry-body{ padding-left: calc(var(--cw) * 12); }
 }
 
 /* ---------------- projects ---------------- */
