@@ -6,7 +6,7 @@
 <title>Juhan H Portfolio</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
@@ -25,301 +25,193 @@
   </div>
 </nav>
 
-<nav class="rail" id="rail" aria-label="Sections">
-  <a class="rail-link" id="rail-home" href="#sec-top" data-target="sec-top">
-    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 10.4 12 4l8 6.4V19a1.5 1.5 0 0 1-1.5 1.5h-13A1.5 1.5 0 0 1 4 19z"/></svg>
-  </a>
-  <a class="rail-link" id="rail-trophies" href="#sec-trophies" data-target="sec-trophies">
-    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7.2 4h9.6v5.1a4.8 4.8 0 0 1-9.6 0z"/><path d="M7.2 5.6H4.4v1.3a3.4 3.4 0 0 0 3.4 3.4M16.8 5.6h2.8v1.3a3.4 3.4 0 0 1-3.4 3.4"/><path d="M12 13.9v3.1M9.4 20.4l.5-3.4h4.2l.5 3.4z"/></svg>
-  </a>
-  <a class="rail-link" id="rail-projects" href="#sec-projects" data-target="sec-projects">
-    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3.2 7.2A1.2 1.2 0 0 1 4.4 6h3.9l1.8 2.2h9.5a1.2 1.2 0 0 1 1.2 1.2v8.4a1.2 1.2 0 0 1-1.2 1.2H4.4a1.2 1.2 0 0 1-1.2-1.2z"/></svg>
-  </a>
-  <a class="rail-link" id="rail-companies" href="#sec-companies" data-target="sec-companies">
-    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3.2" y="7.6" width="17.6" height="12.6" rx="2"/><path d="M9 7.6V6a2 2 0 0 1 2-2h2a2 2 0 0 1 2 2v1.6M3.2 12.6h17.6"/></svg>
-  </a>
-  <a class="rail-link" id="rail-events" href="#sec-events" data-target="sec-events">
-    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3.5" y="5.2" width="17" height="15.3" rx="2.2"/><path d="M3.5 10.2h17M8.2 3.2v4M15.8 3.2v4"/></svg>
-  </a>
-</nav>
-
 <div class="wrap">
   <header id="sec-top">
     <div class="header-text">
       <h1 id="name">Juhan Heinlaid</h1>
       <p id="bio"></p>
-      <a id="header-email" href="mailto:jheinlaid@proton.me">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m4 7 8 6 8-6"/></svg>
-        Contact
-      </a>
-      <a id="header-writeups" href="writeups/">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3.5h8.5L19 8v12.5H6z"/><path d="M14 3.5V8.5h5M9 13h7M9 16.5h7"/></svg>
-        Writeups
-      </a>
+      <div class="header-actions">
+        <a class="btn" href="mailto:jheinlaid@proton.me">Contact</a>
+        <a class="btn" href="https://github.com/pluuto960" target="_blank" rel="noopener">GitHub</a>
+        <a class="btn" href="https://www.linkedin.com/in/juhan-heinlaid/" target="_blank" rel="noopener">LinkedIn</a>
+        <a class="btn" href="writeups/">Writeups</a>
+      </div>
     </div>
     <pre class="pluto" id="pluto-art" aria-hidden="true"></pre>
   </header>
 
-  <section id="sec-trophies">
-    <h2 id="label-trophies"></h2>
-    <div class="trophy-list" id="trophies"></div>
+  <section id="sec-log">
+    <div class="log table frame" id="log"></div>
   </section>
 
   <section id="sec-projects">
-    <h2 id="label-projects"></h2>
-    <div class="project-grid" id="projects"></div>
+    <div class="project-list table frame" id="projects"></div>
   </section>
 
   <section id="sec-companies">
-    <h2 id="label-companies"></h2>
-    <div class="company-list" id="companies"></div>
-  </section>
-
-  <section id="sec-events">
-    <h2 id="label-events"></h2>
-    <ul class="event-list" id="events"></ul>
+    <div class="company-list table frame" id="companies"></div>
   </section>
 
   <footer>
     <span id="footer-text"></span>
+    <span class="footer-links">
+      <a class="btn" href="mailto:jheinlaid@proton.me">Contact</a>
+      <a class="btn" href="https://github.com/pluuto960" target="_blank" rel="noopener">GitHub</a>
+      <a class="btn" href="https://www.linkedin.com/in/juhan-heinlaid/" target="_blank" rel="noopener">LinkedIn</a>
+      <a class="btn" href="writeups/">Writeups</a>
+    </span>
   </footer>
 </div>
 
 <script src="pluto-art.js"></script>
-<div class="hover-preview" id="hover-preview"></div>
-
-<div class="modal-overlay" id="modal-overlay">
-  <div class="modal-box">
-    <button class="modal-close" id="modal-close" aria-label="Close">&times;</button>
-    <div class="date" id="modal-date"></div>
-    <h3 id="modal-title"></h3>
-    <div class="tag-row" id="modal-tags"></div>
-    <p id="modal-details"></p>
-    <div class="modal-shots" id="modal-shots" hidden></div>
-    <div class="modal-discord" id="modal-discord" hidden>
-      <div class="discord-heading">
-        <div>
-          <h4 id="label-discord"></h4>
-          <p id="discord-status" class="discord-status">Loading server status...</p>
-        </div>
-        <span class="discord-live" id="discord-live"><span class="status-dot"></span> LIVE</span>
-      </div>
-      <div class="discord-stats" aria-live="polite">
-        <div class="discord-stat">
-          <span class="discord-stat-label" id="label-members"></span>
-          <strong id="discord-members">--</strong>
-        </div>
-        <div class="discord-stat">
-          <span class="discord-stat-label" id="label-online"></span>
-          <strong id="discord-online">--</strong>
-        </div>
-      </div>
-      <a class="discord-join" id="discord-join" href="#" target="_blank" rel="noopener" hidden></a>
-    </div>
-    <div class="modal-links">
-      <a href="#" class="modal-link" id="modal-link" target="_blank" rel="noopener"></a>
-      <a href="#" class="modal-link" id="modal-ucp-link" target="_blank" rel="noopener" style="display:none"></a>
-    </div>
-  </div>
-</div>
-
+<script src="ascii.js"></script>
 <script>
 const content = {
   en: {
-    bio: "Software engineer who competes in cyber defence. I build backend systems and occasionally break them on purpose.",
+    bio: "Software developer from Tallinn. I build backend systems and compete in CTFs and cyber defence exercises.",
     labels: {
+      log: "Competitions",
+      rank: "Rank",
+      event: "Event",
+      other: "Other",
       projects: "Projects",
-      menu: "Sections",
-      home: "Home",
+      companies: "Companies I've worked for",
       discord: "Life in San Andreas Discord",
       members: "Members",
       online: "Online now",
-      joinDiscord: "Join the Discord ->",
-      events: "Events attended",
-      tags: "Tags:",
-      trophies: "Trophies & certifications",
-      companies: "Companies I've worked for",
-      workedFor: "Worked for",
-      year: "year",
-      years: "years",
-      month: "month",
-      months: "months",
-      lessThanMonth: "Less than a month"
+      joinDiscord: "Join the Discord",
+      viewProject: "View project ->",
+      openUcp: "Open UCP ->"
     },
+    // oldest first; the log shows newest first, grouped by year
+    competitions: [
+      { year: "2024", name: "Cyberspike 24" },
+      { year: "2025", name: "Cyberbattle 25 Prequalification" },
+      { year: "2025", name: "Cyberbattle 25 Final", rank: "#48", of: "500",
+        details: "Finished in 48th place in the final. <a href=\"https://ctftech.com/telia-cyber-battle-of-estonia-x-cyberspike-2025-delivered-excitement-and-top-level-competition/\" target=\"_blank\" rel=\"noopener\">Event write-up<span class=\"ext\" aria-hidden=\"true\">&#8599;</span></a>" },
+      { year: "2025", name: "Team Estlingua - Edtech Estonia Hackathon",
+        details: "Built the Estlingua chatbot with the team during the hackathon - see the project below." },
+      { year: "2026", name: "Noormeister Küberkaitse", rank: "#4",
+        details: "The competition ran over two days. 10 teams took part in both the attack day and the defence day. Internet access was allowed on the attack day, while the defence day simulated a \"blackout\" situation. My classmate and I - both of us developers by training - <strong>finished in 4th place</strong>. Our school only covers cyber security at a minimal level, so we were really happy with how much we had taught ourselves for this competition and how well we managed to put it into practice. (And with how we schooled the students from the other Tallinn school :D)" },
+      { year: "2026", name: "NATO Locked Shields Main Execution event - User Simulation Team SpecOps", rank: "SpecOps", top: true,
+        badge: "NATO CCDCOE // LOCKED SHIELDS",
+        details: "Took part in the main execution event as part of the User Simulation Team and was promoted to UST SpecOps. <a href=\"https://ccdcoe.org/exercises/locked-shields/\" target=\"_blank\" rel=\"noopener\">Official site<span class=\"ext\" aria-hidden=\"true\">&#8599;</span></a>" },
+      { year: "2026", name: "Flight of the Cyber Eagle (\"Küberkotka Lend\") Prequalification 26" },
+      { year: "2026", name: "Flight of the Cyber Eagle (\"Küberkotka Lend\") Final 26", rank: "#16", of: "200",
+        details: "Finished in 16th place in the final. <a href=\"https://www.cr14.ee/et/insights/the-eagle-has-landed-cr14-hosts-first-ever-flight-of-the-cyber-eagle-finale/\" target=\"_blank\" rel=\"noopener\">Event write-up<span class=\"ext\" aria-hidden=\"true\">&#8599;</span></a>" },
+      { year: "2026", name: "Kübernaaskel 26 Prequalification" },
+      { year: "2026", name: "Mārtiņa-CTF (onsite)", rank: "#8",
+        details: "Finished 8th onsite. Took first blood on The Mirage. <a href=\"writeups/the-mirage/\">Read the writeup<span class=\"ext\" aria-hidden=\"true\">&#8599;</span></a>" },
+      { year: "2026", name: "X3 CTF (No AI)", rank: "#48" },
+      { year: "2026", name: "Kübernaaskel 26 Final [NO LLM]", rank: "#28-31",
+        details: "Very fun no llm national cybersecurity event! Had a punch of fun! Highest solve rate came out to be 30% which is quite awesome, shows how much new Estonian cybersecurity talent there is and also how much there is to improve!" }
+    ],
+    other: [
+      { year: "2026", name: "Special Certificate from the School's Head of IT", result: "The smartest software developer", top: true },
+      { year: "2026", name: "Cyberbit platforms Exercises", result: "In progress", pending: true }
+    ],
     projects: [
       { date: "Ongoing", name: "Private CTF tooling", desc: "Tools I build and use for CTF and cyber defence competitions.",
-        preview: "Click here to learn more",
         details: "A collection of personal tools I write and use when competing in CTF and cyber defence events like Cyberbattle, Noormeister Küberkaitse and Flight of the Cyber Eagle.",
         tags: ["CTF", "Security", "Tooling", "Automation"],
         link: "" },
 
       { date: "2024 - Current", name: "School projects", desc: "Most of my school projects are available on my GitHub.",
-        preview: "Click here to learn more",
         details: "Check out my GitHub for a list of my school projects, which range from web apps to C# applications and much more.",
         tags: ["C#", "ASP.NET", "MAUI", "JavaScript","HTML", "MariaDB", "SQL"],
         link: "https://github.com/pluuto960" },
 
       { date: "10/12/2025-11/12/2025", name: "Estlingua Chatbot", desc: "Hackathon project for Estlingua, a language learning platform.",
-        preview: "Click here to learn more",
         details: "A project I worked on during a hackathon for Estlingua, a language learning platform. We built a chatbot that helps users practice their language skills in a conversational manner.",
         tags: ["AI", "Chatbot", "Hackathon"],
         link: "" },
 
       { date: "02/04/2026", name: "School schedule scraper", desc: "Personal scraper for school schedules with a simple .ics converter.",
-        preview: "Click here to learn more",
         details: "A personal project where I built a scraper to extract school schedules and convert them into .ics format for easy calendar integration. For privacy reasons, I cannot provide a link to the project.",
         tags: ["C#", "HTML", "Playwright", "Web Scraping"],
         images: ["images/scraper-1.png", "images/scraper-2.png", "images/scraper-3.png"],
         link: "" },
-      { date: "01/02/2026 - 14/10/2026", name: "Life in San AndreasGTA FiveM roleplay server", desc: "A roleplay server based on the 90s era of GTA. 500+ unique users. ",
-        preview: "Click here to learn more",
+      { date: "01/02/2026 - 14/10/2026", name: "Life in San Andreas GTA FiveM roleplay server", desc: "A roleplay server based on the 90s era of GTA. 500+ unique users. ",
         details: "A roleplay server based on the 90s era of GTA. With over 100+ custom scripts and a whopping 500+ playerbase. This server was made to create a experience not seen before in the Estonian GTA roleplay community. The server is still in development and is currently in closed beta.",
         tags: ["Lua", "SQL", "ESX", "FiveM", "Webmin", "HeidiSQL", "MariaDB", "Json", "IaaS"],
         link: "", ucpLink: "https://lsarp.ee", discord: true }
     ],
-    events: [
-      { name: "Cyberspike 24", date: "2024",
-        details: "" },
-      { name: "Cyberbattle 25 Prequalification", date: "2025",
-        details: "" },
-      { name: "Cyberbattle 25 Final", date: "2025",
-        details: "Finished in 48th place in the final. <a href=\"https://ctftech.com/telia-cyber-battle-of-estonia-x-cyberspike-2025-delivered-excitement-and-top-level-competition/\" target=\"_blank\" rel=\"noopener\">Event write-up<span class=\"ext\" aria-hidden=\"true\">&#8599;</span></a>" },
-      { name: "Team Estlingua - Edtech Estonia Hackathon", date: "2025",
-        details: "Built the Estlingua chatbot with the team during the hackathon - see the project above." },
-      { name: "Noormeister Küberkaitse", date: "2026",
-        details: "The competition ran over two days. 10 teams took part in both the attack day and the defence day. Internet access was allowed on the attack day, while the defence day simulated a \"blackout\" situation. My classmate and I - both of us developers by training - <strong>finished in 4th place</strong>. Our school only covers cyber security at a minimal level, so we were really happy with how much we had taught ourselves for this competition and how well we managed to put it into practice. (And with how we schooled the students from the other Tallinn school :D)" },
-      { name: "NATO Locked Shields Main Execution event - User Simulation Team SpecOps", date: "2026",
-        featured: true, badge: "NATO CCDCOE // LOCKED SHIELDS",
-        details: "Took part in the main execution event as part of the User Simulation Team and was promoted to UST SpecOps. <a href=\"https://ccdcoe.org/exercises/locked-shields/\" target=\"_blank\" rel=\"noopener\">Official site<span class=\"ext\" aria-hidden=\"true\">&#8599;</span></a>" },
-      { name: "Flight of the Cyber Eagle (\"Küberkotka Lend\") Prequalification 26", date: "2026",
-        details: "" },
-      { name: "Flight of the Cyber Eagle (\"Küberkotka Lend\") Final 26", date: "2026",
-        details: "Finished in 16th place in the final. <a href=\"https://www.cr14.ee/et/insights/the-eagle-has-landed-cr14-hosts-first-ever-flight-of-the-cyber-eagle-finale/\" target=\"_blank\" rel=\"noopener\">Event write-up<span class=\"ext\" aria-hidden=\"true\">&#8599;</span></a>" },
-      { name: "Kübernaaskel 26 Prequalification", date: "2026",
-        details: "" },
-      { name: "Mārtiņa-CTF", date: "2026",
-        details: "Finished 8th onsite. Took first blood on The Mirage. <a href=\"writeups/the-mirage/\">Read the writeup<span class=\"ext\" aria-hidden=\"true\">&#8599;</span></a>" },
-      { name: "X3 CTF (No AI)", date: "2026",
-        details: "Finished in 48th place." },
-      { name: "Kübernaaskel 26 Final [NO LLM]", date: "2026",
-        details: "Very fun no llm national cybersecurity event! Had a punch of fun! Highest solve rate came out to be 30% which is quite awesome, shows how much new Estonian cybersecurity talent there is and also how much there is to improve!" }
-    ],
-    trophies: [
-      { year: "2025", name: "Cyberbattle 25 Final", result: "48. place out of ~500",
-        link: "https://ctftech.com/telia-cyber-battle-of-estonia-x-cyberspike-2025-delivered-excitement-and-top-level-competition/" },
-      { year: "2026", name: "Noormeister Küberkaitse", result: "4. place" },
-      { year: "2026", name: "Flight of the Cyber Eagle (\"Küberkotka Lend\") 26 Final", result: "16. place out of ~200",
-        link: "https://www.cr14.ee/et/insights/the-eagle-has-landed-cr14-hosts-first-ever-flight-of-the-cyber-eagle-finale/" },
-      { year: "2026", name: "NATO Locked Shields Main Execution event - User Simulation Team", result: "Promoted to UST SpecOps", highlight: true, featured: true, badge: "NATO CCDCOE // LOCKED SHIELDS",
-        link: "https://ccdcoe.org/exercises/locked-shields/" },
-      { year: "2026", name: "Special Certificate from the School's Head of IT", result: "The smartest software developer", highlight: true },
-      { year: "2026", name: "Mārtiņa-CTF (onsite)", result: "8. place" },
-      { year: "2026", name: "X3 CTF (No AI)", result: "48. place" },
-      { year: "2026", name: "Kübernaaskel 26 Final [NO LLM]", result: "Shared 28-31. place" },
-      { year: "2026", name: "Cyberbit platforms Exercises", result: "In progress", pending: true }
-    ],
     companies: [
-      { name: "Freelance", role: "Junior Software Engineer", period: "01-09-2024 - Current", startDate: "2024-09-01" },
-      { name: "Athletebytes OÜ", role: "Software Engineering Team Lead - Internship", period: "25-06-2026 - 31-08-2026", startDate: "2026-06-25", endDate: "2026-08-31" }
+      { name: "Freelance", role: "Junior Software Engineer", period: "01-09-2024 - Current" },
+      { name: "Athletebytes OÜ", role: "Software Engineering Team Lead - Internship", period: "25-06-2026 - 31-08-2026" }
     ],
     footer: "© 2026 Juhan Heinlaid"
   },
   et: {
-    bio: "Tarkvaraarendaja, kes võistleb küberkaitses. Ehitan backend süsteeme ja aeg-ajalt lõhun neid meelega.",
+    bio: "Tarkvaraarendaja Tallinnast. Ehitan backend-süsteeme ning võistlen CTF-idel ja küberkaitseõppustel.",
     labels: {
+      log: "Võistlused",
+      rank: "Koht",
+      event: "Võistlus",
+      other: "Muu",
       projects: "Projektid",
-      menu: "Sektsioonid",
-      home: "Avaleht",
+      companies: "Ettevõtted, kus olen töötanud",
       discord: "Life in San Andreas Discord",
       members: "Liikmed",
       online: "Hetkel online",
-      joinDiscord: "Liitu Discordiga ->",
-      events: "Osaletud üritused",
-      tags: "Sildid:",
-      trophies: "Auhinnad ja sertifikaadid",
-      companies: "Ettevõtted, kus olen töötanud",
-      workedFor: "Töötanud",
-      year: "aasta",
-      years: "aastat",
-      month: "kuu",
-      months: "kuud",
-      lessThanMonth: "Alla kuu"
+      joinDiscord: "Liitu Discordiga",
+      viewProject: "Vaata projekti ->",
+      openUcp: "Ava UCP ->"
     },
+    competitions: [
+      { year: "2024", name: "Cyberspike 24" },
+      { year: "2025", name: "Cyberbattle 25 eelvoor" },
+      { year: "2025", name: "Cyberbattle 25 finaal", rank: "#48", of: "500",
+        details: "Saavutasin finaalis 48. koha. <a href=\"https://ctftech.com/telia-cyber-battle-of-estonia-x-cyberspike-2025-delivered-excitement-and-top-level-competition/\" target=\"_blank\" rel=\"noopener\">Ülevaade üritusest<span class=\"ext\" aria-hidden=\"true\">&#8599;</span></a>" },
+      { year: "2025", name: "Team Estlingua - Edtech Estonia häkaton",
+        details: "Ehitasime meeskonnaga häkatonil Estlingua vestlusroboti - vaata projekti allpool." },
+      { year: "2026", name: "Noormeister Küberkaitse", rank: "#4",
+        details: "Võistlus koosnes kahest päevast. 10 Tiimi võtsid osa nii ründepäeval kui ka kaitsepäeval. Ründepäeval oli lubatud interneti kasutamine, kuid kaitsepäeval simuleeriti \"blackout\" olukorda. Mina ja mu kursusekaaslane kes on hariduselt arendajad <strong>saavutasime 4. koha</strong>. Kuna koolis me küberturvet õpime minimaalselt siis olime väga rahul sellega kui palju me olime ise juurde õppinud selle võistluse jaoks ning kuidas me suutsime seda praktiseerida. (Ning kuidas me teisele Tallinna kooli õpilastele pähe tegime :D)" },
+      { year: "2026", name: "NATO Locked Shields Main execution - kasutajasimulatsiooni meeskonna SpecOps", rank: "SpecOps", top: true,
+        badge: "NATO CCDCOE // LOCKED SHIELDS",
+        details: "Osalesin põhiharjutusel kasutajasimulatsiooni meeskonnas ja mind ülendati UST SpecOpsi." },
+      { year: "2026", name: "Küberkotka Lend eelvoor 26" },
+      { year: "2026", name: "Küberkotka Lend finaal 26", rank: "#16", of: "200",
+        details: "Saavutasin finaalis 16. koha. <a href=\"https://www.cr14.ee/et/insights/the-eagle-has-landed-cr14-hosts-first-ever-flight-of-the-cyber-eagle-finale/\" target=\"_blank\" rel=\"noopener\">Ülevaade üritusest<span class=\"ext\" aria-hidden=\"true\">&#8599;</span></a>" },
+      { year: "2026", name: "Kübernaaskel eelvoor 26" },
+      { year: "2026", name: "Mārtiņa-CTF (kohapeal)", rank: "#8",
+        details: "Saavutasin kohapeal 8. koha. Sain ülesandel The Mirage esimese vere (first blood). <a href=\"writeups/the-mirage/\">Loe lahenduskäiku<span class=\"ext\" aria-hidden=\"true\">&#8599;</span></a>" },
+      { year: "2026", name: "X3 CTF (no AI)", rank: "#48" },
+      { year: "2026", name: "Kübernaaskel finaal 26 [NO LLM]", rank: "#28-31" }
+    ],
+    other: [
+      { year: "2026", name: "Kooli IT valdkonnajuhi eritunnistus", result: "Kõige nutikam tarkvaraarendaja", top: true },
+      { year: "2026", name: "Cyberbit platvormi harjutused", result: "Pooleli", pending: true }
+    ],
     projects: [
       { date: "Kestev arendus", name: "Privaatsed CTF tööriistad", desc: "Tööriistad, mida ehitan ja kasutan CTF-i ja küberkaitse võistlustel.",
-        preview: "Vajuta siia, et rohkem teada saada",
         details: "Kogu isiklikest tööriistadest, mida kirjutan ja kasutan CTF-i ja küberkaitse võistlustel, nagu Cyberbattle, Noormeister Küberkaitse ja Küberkotka Lend.",
         tags: ["CTF", "Turvalisus", "Tööriistad", "Automatiseerimine"],
         link: "" },
 
       { date: "2024 - Praegu", name: "Kooliprojektid", desc: "Enamik minu kooliprojekte on saadaval minu GitHubis.",
-        preview: "Vajuta siia, et rohkem teada saada.",
         details: "Vaata minu GitHubi, kust leiad nimekirja minu kooliprojektidest, mis ulatuvad veebirakendustest C# rakendusteni ja veel palju muud.",
         tags: ["C#", "ASP.NET", "MAUI", "JavaScript","HTML", "MariaDB", "SQL"],
         link: "https://github.com/pluuto960" },
 
       { date: "10/12/2025-11/12/2025", name: "Estlingua vestlusrobot", desc: "Häkatoni projekt Estlingua jaoks, mis on keeleõppe platvorm.",
-        preview: "Vajuta siia, et rohkem teada saada",
         details: "Projekt, millega töötasin häkatonil Estlingua jaoks, mis on keeleõppe platvorm. Ehitasime vestlusroboti, mis aitab kasutajatel harjutada oma keeleoskust vestluse vormis.",
         tags: ["AI", "Vestlusrobot", "Häkaton"],
         link: "" },
 
       { date: "02/04/2026", name: "Kooli tunniplaani scraper", desc: "Isiklik andmekraapija kooli tunniplaanide jaoks koos lihtsa .ics konverteriga.",
-        preview: "Vajuta siia, et rohkem teada saada",
         details: "Isiklik projekt, kus ehitasin rakenduse kooli tunniplaanide väljavõtmiseks ja nende teisendamiseks .ics formaati, et need oleks lihtne kalendrisse lisada. Privaatsuse tõttu ei saa ma projekti linki jagada.",
         tags: ["C#", "HTML", "Playwright", "Veebi Scraper"],
         images: ["images/scraper-1.png", "images/scraper-2.png", "images/scraper-3.png"],
         link: "" },
       { date: "01/02/2026 - 14/10/2026", name: "Life in San Andreas GTA FiveM rollimänguserver", desc: "Rollimänguserver, mis põhineb GTA 90ndate ajastul. 500+ kasutajat.",
-        preview: "Vajuta siia, et rohkem teada saada",
         details: "Rollimänguserver, mis põhineb GTA 90ndate ajastul. Üle 100 kohandatud skriptiga ja tervelt 500+ mängijaga kogukonnaga. Server loodi, et pakkuda kogemust, mida Eesti GTA rollimängu kogukonnas varem nähtud pole. Server on endiselt arenduses ja praegu suletud beetatestis.",
         tags: ["Lua", "SQL", "ESX", "FiveM", "Webmin", "HeidiSQL", "MariaDB", "Json", "Iaas"],
         link: "", ucpLink: "https://lsarp.ee", discord: true }
     ],
-    events: [
-      { name: "Cyberspike 24", date: "2024",
-        details: "" },
-      { name: "Cyberbattle 25 eelvoor", date: "2025",
-        details: "" },
-      { name: "Cyberbattle 25 finaal", date: "2025",
-        details: "Saavutasin finaalis 48. koha. <a href=\"https://ctftech.com/telia-cyber-battle-of-estonia-x-cyberspike-2025-delivered-excitement-and-top-level-competition/\" target=\"_blank\" rel=\"noopener\">Ülevaade üritusest<span class=\"ext\" aria-hidden=\"true\">&#8599;</span></a>" },
-      { name: "Team Estlingua - Edtech Estonia häkaton", date: "2025",
-        details: "Ehitasime meeskonnaga häkatonil Estlingua vestlusroboti - vaata projekti ülalpool." },
-      { name: "Noormeister Küberkaitse", date: "2026",
-        details: "Võistlus koosnes kahest päevast. 10 Tiimi võtsid osa nii ründepäeval kui ka kaitsepäeval. Ründepäeval oli lubatud interneti kasutamine, kuid kaitsepäeval simuleeriti \"blackout\" olukorda. Mina ja mu kursusekaaslane kes on hariduselt arendajad <strong>saavutasime 4. koha</strong>. Kuna koolis me küberturvet õpime minimaalselt siis olime väga rahul sellega kui palju me olime ise juurde õppinud selle võistluse jaoks ning kuidas me suutsime seda praktiseerida. (Ning kuidas me teisele Tallinna kooli õpilastele pähe tegime :D)" },
-      { name: "NATO Locked Shields Main execution - kasutajasimulatsiooni meeskonna SpecOps", date: "2026",
-        featured: true, badge: "NATO CCDCOE // LOCKED SHIELDS",
-        details: "Osalesin põhiharjutusel kasutajasimulatsiooni meeskonnas ja mind ülendati UST SpecOpsi." },
-      { name: "Küberkotka Lend eelvoor 26", date: "2026",
-        details: "" },
-      { name: "Küberkotka Lend finaal 26", date: "2026",
-        details: "Saavutasin finaalis 16. koha. <a href=\"https://www.cr14.ee/et/insights/the-eagle-has-landed-cr14-hosts-first-ever-flight-of-the-cyber-eagle-finale/\" target=\"_blank\" rel=\"noopener\">Ülevaade üritusest<span class=\"ext\" aria-hidden=\"true\">&#8599;</span></a>" },
-      { name: "Kübernaaskel eelvoor 26", date: "2026",
-        details: "" },
-      { name: "Mārtiņa-CTF", date: "2026",
-        details: "Saavutasin kohapeal 8. koha. Sain ülesandel The Mirage esimese vere (first blood). <a href=\"writeups/the-mirage/\">Loe lahenduskäiku<span class=\"ext\" aria-hidden=\"true\">&#8599;</span></a>" },
-      { name: "X3 CTF (no AI)", date: "2026",
-        details: "Saavutasin 48. koha." },
-      { name: "Kübernaaskel finaal 26", date: "2026",
-        details: "" }
-    ],
-    trophies: [
-      { year: "2025", name: "Cyberbattle 25 finaal", result: "48. koht ~500 seast",
-        link: "https://ctftech.com/telia-cyber-battle-of-estonia-x-cyberspike-2025-delivered-excitement-and-top-level-competition/" },
-      { year: "2026", name: "Noormeister Küberkaitse", result: "4. koht" },
-      { year: "2026", name: "Küberkotka Lend 26 finaal", result: "16. koht ~200 seast",
-        link: "https://www.cr14.ee/et/insights/the-eagle-has-landed-cr14-hosts-first-ever-flight-of-the-cyber-eagle-finale/" },
-      { year: "2026", name: "NATO Locked Shields Main execution - kasutajasimulatsiooni meeskond", result: "Ülendatud UST SpecOpsi", highlight: true, featured: true, badge: "NATO CCDCOE // LOCKED SHIELDS",
-        link: "https://ccdcoe.org/exercises/locked-shields/" },
-      { year: "2026", name: "Kooli IT valdkonnajuhi eritunnistus", result: "Kõige nutikam tarkvaraarendaja", highlight: true },
-      { year: "2026", name: "Mārtiņa-CTF (kohapeal)", result: "8. koht" },
-      { year: "2026", name: "X3 CTF (no AI)", result: "48. koht" },
-      { year: "2026", name: "Kübernaaskel 26 finaal [NO LLM]", result: "Jagasin 28-31. kohta" },
-      { year: "2026", name: "Cyberbit platvormi harjutused", result: "Pooleli", pending: true }
-    ],
     companies: [
-      { name: "Freelance", role: "Noorem Tarkvaraarendaja", period: "01-09-2024 - Praegu", startDate: "2024-09-01" },
-      { name: "Athletebytes OÜ", role: "Tarkvaraarenduse meeskonnajuht - praktika", period: "25-06-2026 - 31-08-2026", startDate: "2026-06-25", endDate: "2026-08-31" }
+      { name: "Freelance", role: "Noorem Tarkvaraarendaja", period: "01-09-2024 - Praegu" },
+      { name: "Athletebytes OÜ", role: "Tarkvaraarenduse meeskonnajuht - praktika", period: "25-06-2026 - 31-08-2026" }
     ],
     footer: "© 2026 Juhan Heinlaid"
   }
@@ -327,36 +219,9 @@ const content = {
 
 let currentLang = 'en';
 
-function formatDuration(startDate, labels, endDate = new Date()){
-  const start = new Date(`${startDate}T00:00:00`);
-  let months = (endDate.getFullYear() - start.getFullYear()) * 12;
-  months += endDate.getMonth() - start.getMonth();
-  if(endDate.getDate() < start.getDate()) months -= 1;
-  months = Math.max(0, months);
-
-  const years = Math.floor(months / 12);
-  const remainingMonths = months % 12;
-  const duration = [];
-  if(years) duration.push(`${years} ${years === 1 ? labels.year : labels.years}`);
-  if(remainingMonths) duration.push(`${remainingMonths} ${remainingMonths === 1 ? labels.month : labels.months}`);
-  return duration.join(', ') || labels.lessThanMonth;
-}
-
 const DISCORD_GUILD_ID = '1475890268900298755';
 const DISCORD_INVITE_URL = 'https://discord.gg/vkQ5PJGsrm';
 const DISCORD_API_URL = 'https://discord.com/api/v10/invites/vkQ5PJGsrm?with_counts=true';
-
-function setDiscordText(key, value){
-  document.getElementById(key).textContent = value;
-}
-
-function renderDiscordLabels(labels){
-  setDiscordText('label-discord', labels.discord);
-  setDiscordText('label-members', labels.members);
-  setDiscordText('label-online', labels.online);
-  const join = document.getElementById('discord-join');
-  join.textContent = labels.joinDiscord;
-}
 
 async function loadDiscordStatus(){
   const members = document.getElementById('discord-members');
@@ -364,6 +229,7 @@ async function loadDiscordStatus(){
   const status = document.getElementById('discord-status');
   const live = document.getElementById('discord-live');
   const join = document.getElementById('discord-join');
+  if(!members) return;
 
   if(DISCORD_INVITE_URL){
     join.href = DISCORD_INVITE_URL;
@@ -398,97 +264,124 @@ async function loadDiscordStatus(){
   }
 }
 
+/* one log line: RANK | EVENT | [+]; with details it is a <details> that opens in place */
+function logEntry(e){
+  const rank = parseInt((e.rank || '').replace('#', ''), 10);
+  const top = e.top || (Number.isFinite(rank) && rank <= 10);
+  const rankCell = e.pending
+    ? '<span class="spin" aria-hidden="true">|</span>'
+    : e.rank
+      ? `<b class="rk">${e.rank}</b>${e.of ? `<span class="c-of">/~${e.of}</span>` : ''}`
+      : e.showYear
+        ? `<span class="c-of">${e.year}</span>`
+        : '<span class="c-none">-</span>';
+  const badge = e.badge ? `<span class="badge">${e.badge}</span>` : '';
+  const result = e.result ? `<span class="c-result">${e.result}</span>` : '';
+  const line = `
+    <span class="c-rank">${rankCell}</span>
+    <span class="c-name">${badge}<span class="c-title">${e.name}</span>${result}</span>
+    <span class="c-toggle" aria-hidden="true"></span>`;
+  const cls = `entry${top ? ' is-top' : ''}${e.pending ? ' is-pending' : ''}`;
+  if(!e.details) return `<div class="${cls}"><div class="entry-line">${line}</div></div>`;
+  return `
+    <details class="${cls}">
+      <summary class="entry-line">${line}</summary>
+      <div class="entry-body">${e.details}</div>
+    </details>`;
+}
+
+function renderLog(c){
+  const years = [...new Set(c.competitions.map(e => e.year))].sort().reverse();
+  const groups = years.map(year => `
+    <div class="sep log-year">${year}</div>
+    ${c.competitions.filter(e => e.year === year).reverse().map(logEntry).join('')}
+  `).join('');
+  document.getElementById('log').innerHTML = `
+    <h2 class="box-title sec-title">${c.labels.log}</h2>
+    <div class="entry-line log-head" aria-hidden="true">
+      <span class="c-rank">${c.labels.rank}</span><span class="c-name">${c.labels.event}</span><span></span>
+    </div>
+    ${groups}
+    <div class="sep log-year">${c.labels.other}</div>
+    ${c.other.map(e => logEntry({ ...e, showYear: true })).join('')}
+  `;
+}
+
+function discordPanel(labels){
+  return `
+    <div class="discord rule-top">
+      <div class="discord-heading">
+        <div>
+          <h4>${labels.discord}</h4>
+          <p id="discord-status" class="discord-status">Loading server status...</p>
+        </div>
+        <span class="discord-live" id="discord-live" hidden><span class="status-dot"></span> LIVE</span>
+      </div>
+      <div class="discord-stats" aria-live="polite">
+        <div class="discord-stat"><span class="discord-stat-label">${labels.members}</span><strong id="discord-members">--</strong></div>
+        <div class="discord-stat"><span class="discord-stat-label">${labels.online}</span><strong id="discord-online">--</strong></div>
+      </div>
+      <a class="btn discord-join" id="discord-join" href="#" target="_blank" rel="noopener" hidden>${labels.joinDiscord}</a>
+    </div>`;
+}
+
+function renderProjects(c){
+  document.getElementById('projects').innerHTML = `
+    <h2 class="box-title sec-title">${c.labels.projects}</h2>
+    ${c.projects.map(p => {
+      const links = [
+        p.link && `<a class="btn" href="${p.link}" target="_blank" rel="noopener">${c.labels.viewProject}</a>`,
+        p.ucpLink && `<a class="btn" href="${p.ucpLink}" target="_blank" rel="noopener">${c.labels.openUcp}</a>`
+      ].filter(Boolean).join('');
+      return `
+      <div class="row project">
+        <details${p.discord ? ' data-discord' : ''}>
+          <summary class="project-line">
+            <span class="p-name">${p.name}</span>
+            <span class="p-date">${p.date}</span>
+            <span class="c-toggle" aria-hidden="true"></span>
+            <span class="p-desc">${p.desc}</span>
+          </summary>
+          <div class="project-body">
+            <p>${p.details || p.desc}</p>
+            ${(p.tags || []).length ? `<div class="tag-row">${p.tags.map(t => `<span class="tag">${t}</span>`).join('')}</div>` : ''}
+            ${(p.images || []).length ? `<div class="shots">${p.images.map(src => `<img src="${src}" alt="${p.name}" loading="lazy">`).join('')}</div>` : ''}
+            ${p.discord ? discordPanel(c.labels) : ''}
+            ${links ? `<div class="project-links">${links}</div>` : ''}
+          </div>
+        </details>
+      </div>`;
+    }).join('')}
+  `;
+}
+
+function renderCompanies(c){
+  document.getElementById('companies').innerHTML = `
+    <h2 class="box-title sec-title">${c.labels.companies}</h2>
+    ${[...c.companies].reverse().map(co => `
+      <div class="row company">
+        <span class="company-info">
+          <span class="company-name">${co.name}</span>
+          <span class="role">${co.role}</span>
+        </span>
+        <span class="period">${co.period}</span>
+      </div>
+    `).join('')}
+  `;
+}
+
 function render(lang){
   const c = content[lang];
   currentLang = lang;
 
   document.getElementById('html-root').setAttribute('lang', lang);
   document.getElementById('bio').textContent = c.bio;
-
-  document.getElementById('label-projects').textContent = c.labels.projects;
-  document.getElementById('label-events').textContent = c.labels.events;
-  document.getElementById('label-trophies').textContent = c.labels.trophies;
-  document.getElementById('label-companies').textContent = c.labels.companies;
   document.getElementById('footer-text').textContent = c.footer;
-  renderDiscordLabels(c.labels);
-  document.getElementById('rail').setAttribute('aria-label', c.labels.menu);
-  [['home', c.labels.home], ['trophies', c.labels.trophies], ['projects', c.labels.projects],
-   ['companies', c.labels.companies], ['events', c.labels.events]].forEach(([key, label]) => {
-    const link = document.getElementById(`rail-${key}`);
-    link.dataset.label = label;
-    link.setAttribute('aria-label', label);
-  });
 
-  document.getElementById('projects').innerHTML = c.projects.map((p, i) => `
-    <div class="project-box" data-index="${i}">
-      <div class="date">${p.date}</div>
-      <h3>${p.name}</h3>
-      <p>${p.desc}</p>
-    </div>
-  `).join('');
-
-  // reticle corner ticks, used only on featured (NATO) rows
-  const TICKS = ['tl','tr','bl','br'].map(p => `<i class="tick ${p}" aria-hidden="true"></i>`).join('');
-
-  document.getElementById('events').innerHTML = [...c.events].reverse().map(e => {
-    const badge = e.badge ? `<span class="event-badge">${e.badge}</span>` : '';
-    const head = `<span class="event-head">${badge}<span class="event-name">${e.name}</span></span><span class="event-date">${e.date}</span>`;
-    const cls = `event-item${e.featured ? ' is-featured' : ''}`;
-    const ticks = e.featured ? TICKS : '';
-    if(!e.details) return `<li class="${cls} event-plain">${ticks}${head}</li>`;
-    return `
-      <li class="${cls}">
-        ${ticks}
-        <details>
-          <summary>${head}<span class="event-chevron" aria-hidden="true"></span></summary>
-          <p class="event-details">${e.details}</p>
-        </details>
-      </li>
-    `;
-  }).join('');
-
-  document.getElementById('trophies').innerHTML = [...c.trophies].reverse().map(t => {
-    const rank = parseInt(t.result, 10);
-    const top = !t.pending && (t.highlight || (Number.isFinite(rank) && rank <= 10));
-    const tag = t.link ? 'a' : 'div';
-    const attrs = t.link ? ` href="${t.link}" target="_blank" rel="noopener"` : '';
-    const ext = t.link ? '<span class="ext" aria-hidden="true">&#8599;</span>' : '';
-    // "48. place out of ~500" / "48. koht ~500 seast" -> big numeral + small remainder
-    const m = !t.pending && /^(\d+)\.\s*\S+\s*(.*)$/.exec(t.result);
-    const result = m
-      ? `<span class="trophy-rank">#${m[1]}</span>${m[2] ? `<span class="trophy-of">${m[2]}</span>` : ''}`
-      : t.result;
-    const rowCls = ['trophy-row', t.link && 'is-link', t.featured && 'is-featured', top && 'is-top', t.pending && 'is-pending']
-      .filter(Boolean).join(' ');
-    return `
-      <${tag} class="${rowCls}"${attrs}>
-        ${t.featured ? TICKS : ''}
-        <div class="trophy-main">
-          ${t.badge ? `<span class="trophy-badge">${t.badge}</span>` : ''}
-          <span class="trophy-name">${t.name}${ext}</span>
-          <span class="trophy-year">${t.year}</span>
-        </div>
-        <span class="trophy-result">${result}</span>
-      </${tag}>
-    `;
-  }).join('');
-
-  document.getElementById('companies').innerHTML = [...c.companies].reverse().map(co => `
-    <div class="company-box">
-      <div class="company-info">
-        <span class="company-name">${co.name}</span>
-        <span class="role">${co.role}</span>
-      </div>
-      <div class="company-meta">
-        <span class="period">${co.period}</span>
-        <span class="duration">${c.labels.workedFor}: ${formatDuration(co.startDate, c.labels, co.endDate ? new Date(`${co.endDate}T00:00:00`) : new Date())}</span>
-      </div>
-    </div>
-  `).join('');
-
-  // hide the modal/tooltip in case the language changes while one is open
-  closeModal();
-  hidePreview();
+  renderLog(c);
+  renderProjects(c);
+  renderCompanies(c);
+  ['log', 'projects', 'companies'].forEach(id => asciiFrame(document.getElementById(id)));
 }
 
 function setLang(lang){
@@ -497,181 +390,11 @@ function setLang(lang){
   render(lang);
 }
 
-/* ---------------- hover preview ----------------
-   Follows the cursor, flips at the viewport edges and stays clamped inside it.
-   Positions are written as a transform, batched into one rAF per frame, so a
-   fast pointer never forces a synchronous layout. All of it is plain CSS
-   pixels - which is why the page scales through the root font-size rather than
-   `zoom`, whose scaled coordinate space used to drag the box off target. */
-const previewEl = document.getElementById('hover-preview');
-const projectsEl = document.getElementById('projects');
+// Discord stats load the first time the San Andreas row is opened
+document.addEventListener('toggle', (e) => {
+  if(e.target.matches && e.target.matches('details[data-discord]') && e.target.open) loadDiscordStatus();
+}, true);
 
-const PREVIEW_GAP = 0.75;   // rem between cursor and box
-const PREVIEW_EDGE = 0.5;   // rem between box and viewport edge
-
-let previewIndex = null;    // data-index currently being previewed
-let previewFrame = 0;
-let pointerX = 0;
-let pointerY = 0;
-
-function rem(value){
-  return value * parseFloat(getComputedStyle(document.documentElement).fontSize);
-}
-
-function hidePreview(){
-  previewIndex = null;
-  previewEl.classList.remove('is-visible');
-  if(previewFrame){
-    cancelAnimationFrame(previewFrame);
-    previewFrame = 0;
-  }
-}
-
-function placePreview(){
-  if(previewIndex === null) return;
-
-  const gap = rem(PREVIEW_GAP);
-  const edge = rem(PREVIEW_EDGE);
-  const w = previewEl.offsetWidth;
-  const h = previewEl.offsetHeight;
-  const vw = document.documentElement.clientWidth;
-  const vh = document.documentElement.clientHeight;
-
-  // sit below-right of the cursor, flipping to the other side when it overflows
-  let x = pointerX + gap;
-  let y = pointerY + gap;
-  if(x + w + edge > vw) x = pointerX - gap - w;
-  if(y + h + edge > vh) y = pointerY - gap - h;
-
-  // a box with no room on either side still stays fully on screen
-  x = Math.min(Math.max(x, edge), Math.max(edge, vw - w - edge));
-  y = Math.min(Math.max(y, edge), Math.max(edge, vh - h - edge));
-
-  previewEl.style.transform = `translate3d(${Math.round(x)}px, ${Math.round(y)}px, 0)`;
-}
-
-function queuePreview(){
-  if(previewFrame) return;
-  previewFrame = requestAnimationFrame(() => {
-    previewFrame = 0;
-    placePreview();
-  });
-}
-
-function showPreview(box){
-  const project = content[currentLang].projects[box.dataset.index];
-  if(!project){ hidePreview(); return; }
-
-  if(box.dataset.index !== previewIndex){
-    previewIndex = box.dataset.index;
-    const tags = project.tags || [];
-    previewEl.innerHTML = `
-      <div class="preview-text">${project.preview || project.desc}</div>
-      ${tags.length ? `
-        <div class="preview-tags-label">${content[currentLang].labels.tags}</div>
-        <div class="tag-row">${tags.map(t => `<span class="tag">${t}</span>`).join('')}</div>
-      ` : ''}
-    `;
-    placePreview();                 // place it before it fades in, not after
-    previewEl.classList.add('is-visible');
-    return;
-  }
-  queuePreview();
-}
-
-if(window.matchMedia('(hover: hover) and (pointer: fine)').matches){
-  projectsEl.addEventListener('pointermove', (e) => {
-    if(e.pointerType !== 'mouse'){ hidePreview(); return; }
-    pointerX = e.clientX;
-    pointerY = e.clientY;
-    const box = e.target.closest('.project-box');
-    if(box) showPreview(box);
-    else hidePreview();
-  });
-  projectsEl.addEventListener('pointerleave', hidePreview);
-  window.addEventListener('scroll', hidePreview, { passive: true });
-  window.addEventListener('resize', hidePreview);
-  window.addEventListener('blur', hidePreview);
-}
-
-/* ---------------- project detail modal ---------------- */
-const modalOverlay = document.getElementById('modal-overlay');
-
-function openModal(project){
-  document.getElementById('modal-date').textContent = project.date;
-  document.getElementById('modal-title').textContent = project.name;
-  document.getElementById('modal-details').textContent = project.details || project.desc;
-  const discordPanel = document.getElementById('modal-discord');
-  discordPanel.hidden = !project.discord;
-  if(project.discord) loadDiscordStatus();
-
-  document.getElementById('modal-tags').innerHTML = (project.tags || [])
-    .map(t => `<span class="tag">${t}</span>`).join('');
-
-  const shotsEl = document.getElementById('modal-shots');
-  const images = project.images || [];
-  shotsEl.hidden = images.length === 0;
-  shotsEl.innerHTML = images
-    .map(src => `<img src="${src}" alt="${project.name}" loading="lazy">`).join('');
-
-  const linkEl = document.getElementById('modal-link');
-  if(project.link){
-    linkEl.href = project.link;
-    linkEl.textContent = 'View project →';
-    linkEl.style.display = 'inline-block';
-  } else {
-    linkEl.style.display = 'none';
-  }
-
-  const ucpLinkEl = document.getElementById('modal-ucp-link');
-  if(project.ucpLink){
-    ucpLinkEl.href = project.ucpLink;
-    ucpLinkEl.textContent = 'Open UCP →';
-    ucpLinkEl.style.display = 'inline-block';
-  } else {
-    ucpLinkEl.style.display = 'none';
-  }
-
-  modalOverlay.classList.add('active');
-  hidePreview();
-}
-
-function closeModal(){
-  modalOverlay.classList.remove('active');
-}
-
-document.getElementById('projects').addEventListener('click', (e) => {
-  const box = e.target.closest('.project-box');
-  if(!box) return;
-  const project = content[currentLang].projects[box.dataset.index];
-  if(project) openModal(project);
-});
-
-document.getElementById('modal-close').addEventListener('click', closeModal);
-modalOverlay.addEventListener('click', (e) => {
-  if(e.target === modalOverlay) closeModal();
-});
-document.addEventListener('keydown', (e) => {
-  if(e.key === 'Escape') closeModal();
-});
-
-/* ---------------- section rail ---------------- */
-const railLinks = [...document.querySelectorAll('.rail-link')];
-const railSections = railLinks
-  .map(link => document.getElementById(link.dataset.target))
-  .filter(Boolean);
-
-function setActiveRail(id){
-  railLinks.forEach(link => link.classList.toggle('is-active', link.dataset.target === id));
-}
-
-if('IntersectionObserver' in window){
-  const railObserver = new IntersectionObserver((entries) => {
-    const visible = entries.filter(e => e.isIntersecting);
-    if(visible.length) setActiveRail(visible[0].target.id);
-  }, { rootMargin: '-15% 0px -70% 0px' });
-  railSections.forEach(section => railObserver.observe(section));
-}
 render('en');
 </script>
 
